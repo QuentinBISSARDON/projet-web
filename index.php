@@ -1,3 +1,8 @@
+<?php
+
+
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -10,5 +15,8 @@
 </head>
 <body>
     <h2>Cv Quentin BISSARDON</h2>
-</body>
-</html>
+
+
+<?php
+include 'divers/footer.php';
+?>
