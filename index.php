@@ -5,9 +5,10 @@
     <link rel="stylesheet" src="style.css">
     <script src="script.js"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>CV Quentin BISSARDON</title>
+    <link rel="icon" type="image/x-icon" href="sad_bob.jpg">
 </head>
 <body>
-    
+    <h1>Cv Quentin BISSARDON</h1>
 </body>
 </html>
