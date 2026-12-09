@@ -1,0 +1,11 @@
+* {
+    display: flex;
+}
+
+
+
+.info {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;  
+}
