@@ -2,7 +2,7 @@
 require_once 'divers/header.php';
 
 ?>
-    <h2>Cv Quentin BISSARDON</h2>
+    <h2 class="nameTitle">Quentin BISSARDON</h2>
 
 
 <?php
